@@ -1,1 +1,1 @@
-# Hot to create a new kernel on Jupyter
+# How to create a new kernel on Jupyter
