@@ -4,4 +4,6 @@
 
 ### [[Alternatives | Alternatives]]
 
+- [[Visual Studio Code | Alternatives#Visual Studio Code]]
+
 ***

@@ -23,9 +23,13 @@ We are currently using the ``jupyter/datascience-notebook:python-3.11`` Docker i
 
 [[/images/jupyter-home.png]]
 
-[jupyter-datascience]: https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html#jupyter-datascience-notebook
-
 ## Custom kernels
 
 You can add your own custom Python kernels with the process [[detailed here | How to create a new kernel on Jupyter]].
 
+# Alternatives
+
+If you prefer to use another editor to develop on the server, some alternatives are possible.
+[[Visual Studio Code | Alternatives#Visual Studio Code]] is a free and very customizable editor that supports many languages and works well with Jupyter notebooks.
+
+[jupyter-datascience]: https://jupyter-docker-stacks.readthedocs.io/en/latest/using/selecting.html#jupyter-datascience-notebook
