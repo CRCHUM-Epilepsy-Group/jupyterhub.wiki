@@ -18,7 +18,7 @@ Some kernels are pre-installed with the current configuration:
 - R; Just like the Python 3 kernel, the R kernel comes ready to go, with many useful packages already installed.
 - Julia; Julia is "a flexible dynamic language, appropriate for scientific and numerical computing, with performance comparable to traditional statically-typed languages" and comes preinstalled with popular packages.
 
-The exact configuration of the kernels can be found [here](jupyter-datascience).
+The exact configuration of the kernels can be found [here][jupyter-datascience].
 We are currently using the ``jupyter/datascience-notebook:python-3.11`` Docker image.
 
 [[/images/jupyter-home.png]]

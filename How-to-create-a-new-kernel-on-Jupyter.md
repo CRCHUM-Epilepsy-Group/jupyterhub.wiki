@@ -19,7 +19,7 @@ You should now see something similar in a terminal:
 USERNAME@recherche-bouassi-1:~$
 ```
 
-We are now ready to create a new [virtual environment](conda-env) and register it as a Jupyter kernel.
+We are now ready to create a new [virtual environment][conda-env] and register it as a Jupyter kernel.
 The first command is to create the environment:
 ```sh
 conda create --name new_env
@@ -60,7 +60,7 @@ jupyter kernelspec uninstall new_env  # Unregister the kernel to Jupyter
 conda remove -n new_env --all  # Remove the virtual environment completely (optional)
 ```
 
-More details on managing environments can be found on [conda's documentation](conda-manage-env).
+More details on managing environments can be found on [conda's documentation][conda-manage-env].
 
 [conda-env]: https://docs.conda.io/projects/conda/en/latest/user-guide/concepts/environments.html
 [conda-manage-env]: https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html

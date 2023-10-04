@@ -2,9 +2,9 @@ While using alternative editors will not allow you to take advantage of all the 
 
 # Visual Studio Code
 
-[Visual Studio Code](vscode) (often abbreviated VS Code) is one of the most popular integrated development environment (IDE) curently.
+[Visual Studio Code][vscode] (often abbreviated VS Code) is one of the most popular integrated development environment (IDE) curently.
 
-You will need the [Remote - SSH](remote-ssh) extension installed for this to work.
+You will need the [Remote - SSH][remote-ssh] extension installed for this to work.
 
 ## Login
 
@@ -12,7 +12,7 @@ We will first look at how to connect quickly, before setting up a more practical
 
 ### Quick Login
 
-This method is based on this [**Getting Started** section](remote-ssh).
+This method is based on this [**Getting Started** section][remote-ssh].
 
 1. Press ``F1`` and run the **Remote-SSH: Connect to Host...** command.
 2. Enter you user and host in the following format in the input box that appears and press enter:
@@ -25,7 +25,7 @@ This method is based on this [**Getting Started** section](remote-ssh).
 <!-- setup passwordless login to the server -->
 
 Passwordless login is the recommended way if you are planning on using VS Code often to code on the server, otherwise you will have to enter your password every time you login.
-A good article explaining how to setup passwordless login (also known as key based authentication) can be found [here](key-based-auth), but assuming you are on a Windows computer accessing the (Linux) server, here are the main steps.
+A good article explaining how to setup passwordless login (also known as key based authentication) can be found [here][key-based-auth], but assuming you are on a Windows computer accessing the (Linux) server, here are the main steps.
 Reading the article first is suggested to understand the steps.
 
 ## Kernel
