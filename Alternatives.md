@@ -2,7 +2,7 @@ While using alternative editors will not allow you to take advantage of all the 
 
 # Visual Studio Code
 
-[Visual Studio Code](vscode) (often abreviated VS Code) is one of the most popular integrated development environment (IDE) curently.
+[Visual Studio Code](vscode) (often abbreviated VS Code) is one of the most popular integrated development environment (IDE) curently.
 
 You will need the [Remote - SSH](remote-ssh) extension installed for this to work.
 
