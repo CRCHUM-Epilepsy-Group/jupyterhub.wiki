@@ -1,1 +1,67 @@
 # How to create a new kernel on Jupyter
+
+This page explains how to create a Python kernel for a Jupyter Notebook.
+Custom kernels can be important when you want to have seperate dependancies for a specific project, or when you wish to not have all your packages installed in the same environement.
+
+By default, several kernels are already installed, with the Python, Julia and R languages, and most scientific packages already installed, but there might be situations where other packages are necessary.
+
+[[/images/jupyter-launcher.png|launcher]]
+
+To create a new Python kernel, we must do it from the ``recherche-bouassi-1`` server directly.
+First, log in through SSH, where ``USERNAME`` is your user account on the server:
+```sh
+$ ssh USERNAME@recherche-bouassi-1
+```
+
+Unless you set passwordless SSH login, it will ask you for your password.
+If you use PuTTY instead, you will need to configure your session accordingly.
+
+You should now see something similar in a terminal:
+```sh
+USERNAME@recherche-bouassi-1:~$
+```
+
+We are now ready to create a new [virtual environment](conda-env) and register it as a Jupyter kernel.
+The first command is to create the environment:
+```sh
+conda create --name new_env
+```
+
+To create an environment with a specific version of Python:
+```sh
+conda create --name new_env python=3.11
+```
+
+We can then install the kernel itself into the newly created environment:
+```sh
+conda activate new_env  # Activate the new environment
+conda install ipykernel
+```
+
+You can install the required packages here, or later when needed:
+```sh
+conda activate new_env  # If not already activated!
+conda install scipy scikit-learn astropy other-packages-here
+```
+
+Then we can register the kernel to Jupyter:
+```sh
+python -m ipykernel install --user --name new_env --display-name "New Env (Python 3.11)"
+```
+
+And it should now show up on the Jupyter Launcher page.
+Note that the ``--name new_env`` and ``--display-name "New Env (Python 3.11)`` options can be whatever you like, and do not need to be the same name as the virtual environment created with ``conda``, but to keep things easier to manage it is recommended to name them in a similar way.
+
+[[/images/jupyter-new-env.png|new-env]]
+
+
+If you ever want to delete a custom kernel, you can with the following commands:
+```sh
+jupyter kernelspec uninstall new_env  # Unregister the kernel to Jupyter
+conda remove -n new_env --all  # Remove the virtual environment completely (optional)
+```
+
+More details on managing environments can be found on [conda's documentation](conda-manage-env).
+
+[conda-env]: https://docs.conda.io/projects/conda/en/latest/user-guide/concepts/environments.html
+[conda-manage-env]: https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html
