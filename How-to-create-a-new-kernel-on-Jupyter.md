@@ -1,5 +1,3 @@
-# How to create a new kernel on Jupyter
-
 This page explains how to create a Python kernel for a Jupyter Notebook.
 Custom kernels can be important when you want to have seperate dependancies for a specific project, or when you wish to not have all your packages installed in the same environement.
 
