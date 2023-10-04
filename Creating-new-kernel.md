@@ -50,10 +50,11 @@ python -m ipykernel install --user --name new_env --display-name "New Env (Pytho
 ```
 
 And it should now show up on the Jupyter Launcher page.
-Note that the ``--name new_env`` and ``--display-name "New Env (Python 3.11)`` options can be whatever you like, and do not need to be the same name as the virtual environment created with ``conda``, but to keep things easier to manage it is recommended to name them in a similar way.
 
 [[/images/jupyter-new-env.png|new-env]]
 
+Note that the ``--name new_env`` and ``--display-name "New Env (Python 3.11)"`` options in the previous command can be whatever you like, and do not need to be the same name as the virtual environment created with ``conda``.
+But to keep things easier to manage it is recommended to name them in a similar way.
 
 If you ever want to delete a custom kernel, you can with the following commands:
 ```sh
