@@ -64,3 +64,4 @@ More details on managing environments can be found on [conda's documentation](co
 
 [conda-env]: https://docs.conda.io/projects/conda/en/latest/user-guide/concepts/environments.html
 [conda-manage-env]: https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html
+[reference]: https://medium.com/@nrk25693/how-to-add-your-conda-environment-to-your-jupyter-notebook-in-just-4-steps-abeab8b8d084
