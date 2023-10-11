@@ -49,7 +49,7 @@ Reading the article first is suggested to understand the steps.
    If prompted, enter your password.
 
 Once done, we can go a little further and set up additional SSH configuration to make things easier.
-Start by pressing ``F1`` and run the **Remote-SSH: Open SSH Configuration File...** and select the file in ``C:\Users\your-user\.ssh\config``.
+In VS Code, start by pressing ``F1`` and run the **Remote-SSH: Open SSH Configuration File...** and select the file in ``C:\Users\your-user\.ssh\config``.
 
 This is a configuration file for easy access to SSH servers you might have.
 We will setup a configuration for ``recherche-bouassi-1`` as follow:
