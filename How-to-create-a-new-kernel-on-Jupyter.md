@@ -41,10 +41,11 @@ conda activate new_env  # Activate the new environment
 conda install ipykernel
 ```
 
-You can install the required packages here, or later when needed:
+You can install the required packages here, both with conda or pip, or later when needed:
 ```sh
 conda activate new_env  # If not already activated!
 conda install scipy scikit-learn astropy other-packages-here
+pip install tensorflow seaborn
 ```
 
 Then we can register the kernel to Jupyter:
