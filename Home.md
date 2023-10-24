@@ -20,7 +20,7 @@ Some kernels are pre-installed with the current configuration:
 - R; Just like the Python 3 kernel, the R kernel comes ready to go, with many useful packages already installed.
 
 The exact configuration of the kernels can be found [here][jupyter-datascience].
-We are currently using the ``jupyter/datascience-notebook:python-3.11`` Docker image.
+We are currently using the ``jupyter/datascience-notebook:python-3.11`` Docker image as a base, with MATLAB r2020b on top for the MATLAB Kernel.
 
 [[/images/jupyter-home.png]]
 
