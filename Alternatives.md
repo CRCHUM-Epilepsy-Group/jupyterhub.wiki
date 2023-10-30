@@ -5,7 +5,8 @@ While using alternative editors will not allow you to take advantage of all the 
 [Visual Studio Code][vscode] (often abbreviated VS Code) is one of the most popular integrated development environment (IDE) curently.
 One big advantage of VS Code over Jupyter is the autocompletion and suggestions feature made available by the various extensions.
 
-You will need the [Remote - SSH][remote-ssh] extension installed for this to work.
+You can download the **[User Installer](https://code.visualstudio.com/download#)** on CHUM computers, without needing admin rights.
+You will also need the [Remote - SSH][remote-ssh] extension installed for this to work.
 
 ## Login
 
