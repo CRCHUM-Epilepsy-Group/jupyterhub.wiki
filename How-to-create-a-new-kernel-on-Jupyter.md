@@ -70,6 +70,8 @@ More details on managing environments can be found on [conda's documentation][co
 
 # New kernel with ``venv``
 
+Kernels with ``venv`` might break eventually, since they use the system's Python executable instead of installing a new executable for each environment, so use at your own risk!
+
 Starting from [[Connecting to the server | How to create a new kernel on Jupyter#Connecting to the server]], once connected with your user, run the following commands to create a new virtual environment and register it as a Jupyter kernel.
 
 First, create the environment:

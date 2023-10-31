@@ -28,6 +28,10 @@ We are currently using the ``jupyter/datascience-notebook:python-3.11`` Docker i
 
 You can add your own custom Python kernels with the process [[detailed here | How to create a new kernel on Jupyter]].
 
+# FAQ
+
+A list of common questions you might be asking yourself, [[look here to find some answers | FAQ]].
+
 # Alternatives
 
 If you prefer to use another editor to develop on the server, some alternatives are possible.
