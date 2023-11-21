@@ -34,3 +34,12 @@ You can then reinstall your packages in the newly created environment, and regis
 
 Yes! Once an environment is created with ``conda`` and activated, packages installed with ``pip`` will be in the environment.
 And as mentionned [[previously | How to create a new kernel on Jupyter#New kernel with conda]], ``conda`` environments are more reliable as Jupyter kernels.
+
+# How can I have interactive figures with matplotlib inside Jupyter?
+
+1. Install ``ipympl`` in your environment / kernel.
+   1. ``conda install -c conda-forge ipympl`` or ``pip install ipympl``.
+2. Add the Jupyter magic comment ``%matplotlib widget`` at the top of a cell where a matplotlib figure is being plotted.
+3. Run the cell, and you should have an interactive plot, where you can zoom in, move around, and more!
+
+**Note**: This will not work with packages that work by opening a new window, such as MNE (``mne.io.Raw.plot()`` for example)
