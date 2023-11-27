@@ -27,7 +27,7 @@ Restarting your Jupyter server will not affect other people's work, since every 
 This happens when a kernel was installed from a virtual environment created with ``venv`` or ``pyvenv``.
 These virtual environment managers do not install a stand-alone Python executable, but rather create a link to the system's Python executable, which Jupyter cannot see.
 
-The solution is to [[create the environment with ``conda`` instead | How to create a new kernel on Jupyter#New kernel with conda]], as this will install a Python executable in the virtual environment, with the Python version of your choice.
+The solution is to [[create the environment with conda instead | How to create a new kernel on Jupyter#New kernel with conda]], as this will install a Python executable in the virtual environment, with the Python version of your choice.
 You can then reinstall your packages in the newly created environment, and register it as a Jupyter kernel.
 
 # My packages are installed with pip, can I create an environment with conda?
